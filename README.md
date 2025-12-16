@@ -98,8 +98,4 @@ python scripts/benchmark_task7.py
 | **Materialized Views** | Pre-calculated Aggregates for Startups. | **18x Faster** Queries. |
 | **Indexing** | Added B-Tree Index on Country Names. | **10x Faster** Query Planning. |
 
----
 
-## 📝 Author
-**Kushal Sacharya**
-*Data Engineering Assignment - December 2025*
