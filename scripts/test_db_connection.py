@@ -19,7 +19,7 @@ def test_connection():
         cur.execute("SELECT version();")
         db_version = cur.fetchone()
         
-        print("Connected to PostgreSQL/NeonDB")
+        print("Connected to NeonDB")
         print(f"Database Version: {db_version[0]}")
         
         cur.close()
